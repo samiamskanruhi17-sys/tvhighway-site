@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tvhighway.org/sitemap.xml
+Sitemap: https://tvhighway.org/rss.xml
