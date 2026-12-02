@@ -212,4 +212,10 @@
     <priority>0.9</priority>
     <changefreq>daily</changefreq>
   </url>
+  <url>
+    <loc>https://tvhighway.org/news/media-digest-20261202-fuwy5o.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.9</priority>
+    <changefreq>daily</changefreq>
+  </url>
 </urlset>
